@@ -27,6 +27,7 @@ It's most likely not transferable 1:1 to anyone else, but if you find it useful 
 - **Itsycal** ([Website](https://www.mowglii.com/itsycal/)) - Calendar for the menubar.
 - **Keka** ([Website](https://www.keka.io/)) - Archiver.
 - **MeetingBar** ([Website](https://meetingbar.app)) - Show upcoming meetings in the menubar.
+- **PearCleaner** ([Website](https://github.com/alienator88/Pearcleaner)) - Clean unused files.
 
 ### Security and Privacy
 
