@@ -15,7 +15,6 @@ It's most likely not transferable 1:1 to anyone else, but if you find it useful 
 - **Alfred** ([Website](https://www.alfredapp.com/)) - Replaces the default macOS spotlight search. 💷 34 GBP (Powerpack)
   - [Additional workflows](https://github.com/alfred-workflows/awesome-alfred-workflows):
     - [Slack](https://github.com/yannickglt/alfred-slack)
-- **AltTab** ([Website](https://alt-tab-macos.netlify.app)) - Better application switcher (ALT-TAB replacement).
 - **Amphetamine** ([App Store](https://apps.apple.com/de/app/amphetamine/id937984704)) - Prevents the screensaver and hibernation.
 - **BetterTouchTool** ([Website](https://folivora.ai/downloads)) - Keyboard customization. 💵 10 USD
 - **CotEditor** ([Website](https://coteditor.com/) ▪ [App Store](https://apps.apple.com/app/coteditor/id1024640650)) - Text editor.
@@ -27,6 +26,7 @@ It's most likely not transferable 1:1 to anyone else, but if you find it useful 
 - **Keka** ([Website](https://www.keka.io/)) - Archiver.
 - **MeetingBar** ([Website](https://meetingbar.app)) - Show upcoming meetings in the menubar.
 - **PearCleaner** ([Website](https://github.com/alienator88/Pearcleaner)) - Clean unused files.
+- **Switch** ([Website](https://github.com/Sanyam-G/switch)) - Better application switcher (ALT-TAB replacement).
 
 ### Security and Privacy
 
