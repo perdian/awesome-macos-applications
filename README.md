@@ -47,6 +47,7 @@ It's most likely not transferable 1:1 to anyone else, but if you find it useful 
 - **IINA** ([Website](https://iina.io)) - Media player.
 - **MakeMKV** ([Website](https://www.makemkv.com)) - DVD/Blu-ray extractor.
 - **Open Broadcaster Software** ([Website](https://obsproject.com/)) - Screen broadcaster.
+- **OrkasVideoStudio** ([Website](https://github.com/Orkas-AI/Orkas-VideoStudio)) - MIT-licensed, local-first CLI and MCP toolkit for coding agents to compose and edit videos from editable plan.json timelines.
 - **Camera Controller** ([Website](https://github.com/Itaybre/CameraController)) - Configure webcam settings.
 
 ### World Wide Web, Cloud Storage and Communication
