@@ -36,6 +36,7 @@ It's most likely not transferable 1:1 to anyone else, but if you find it useful 
 
 - **Anytype** ([Website](https://anytype.io)) - Note keeping (incl. iOS synchronization).
 - **Numi** ([Website](https://numi.app)) - Calculator and converter.
+- **Orkas** ([Website](https://orkas.ai/?source=gh_perdian)) - Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
 - **Scrivener** ([Website](https://www.literatureandlatte.com/scrivener/download)) - Note keeping, everything related to writing. 💶 70 EUR
 
 ### Multimedia
