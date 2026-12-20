@@ -15,6 +15,7 @@ It's most likely not transferable 1:1 to anyone else, but if you find it useful 
 - **Alfred** ([Website](https://www.alfredapp.com/)) - Replaces the default macOS spotlight search. 💷 34 GBP (Powerpack)
   - [Additional workflows](https://github.com/alfred-workflows/awesome-alfred-workflows):
     - [Slack](https://github.com/yannickglt/alfred-slack)
+  - [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - **Amphetamine** ([App Store](https://apps.apple.com/de/app/amphetamine/id937984704)) - Prevents the screensaver and hibernation.
 - **BetterTouchTool** ([Website](https://folivora.ai/downloads)) - Keyboard customization. 💵 10 USD
 - **CotEditor** ([Website](https://coteditor.com/) ▪ [App Store](https://apps.apple.com/app/coteditor/id1024640650)) - Text editor.
